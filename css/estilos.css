@@ -136,7 +136,7 @@ h2 { font-size: clamp(2.2rem, 4.5vw, 3.6rem); font-weight: 300; line-height: 1.0
 .carousel-count { color: #c0d1c7; font-size: .82rem; font-variant-numeric: tabular-nums; letter-spacing: .08em; }
 
 .about { display: grid; grid-template-columns: .8fr 1.2fr; align-items: center; gap: 80px; }
-.portrait { display: block; width: 100%; max-width: 380px; aspect-ratio: 3 / 4; border-radius: 200px 200px 6px 6px; object-fit: cover; object-position: center top; }
+.portrait { display: block; width: 100%; max-width: 380px; aspect-ratio: 2 / 3; border-radius: 200px 200px 6px 6px; object-fit: cover; object-position: center top; }
 .about-copy h2 { margin-bottom: 24px; }
 .about-copy > p:not(.eyebrow) + p { margin-top: 1.1em; }
 .certificates { margin-top: 100px; }
